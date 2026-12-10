@@ -20,6 +20,8 @@
     
     p.mb-5(data-aos="fade-right") De manera particular, el geoturismo adquiere relevancia porque promueve la valoración de la geodiversidad, del paisaje y del patrimonio asociado al territorio, integrando componentes naturales, geológicos y culturales. A través de este enfoque, el aprendiz podrá reconocer la importancia de los geoparques, del patrimonio y de los recursos y atractivos turísticos como base para comprender la actividad del geoturismo en la región.
     
+    // prueba cambio codigo 
+    
     .row.justify-content-center.align-items-center(data-aos="fade-left")         
       .col-lg-12
         figure
