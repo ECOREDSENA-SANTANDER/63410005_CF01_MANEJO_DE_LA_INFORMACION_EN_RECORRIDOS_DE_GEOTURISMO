@@ -83,7 +83,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/62650003_CF01_CFA.pdf',
+        download: 'downloads/63410005_CF01_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
